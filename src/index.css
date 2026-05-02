@@ -1,0 +1,81 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 50%, #2a2a2a 100%);
+  color: #ffffff;
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ff6b6b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ff5252;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+  }
+
+  .login-card, .home-form {
+    padding: 2rem 1rem;
+    margin: 1rem;
+  }
+
+  .login-title, .home-title {
+    font-size: 2rem;
+  }
+
+  .room-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .movies-list, .results-list, .smart-results-list {
+    grid-template-columns: 1fr;
+  }
+
+  .filters {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-title, .home-title, .room-title {
+    font-size: 1.8rem;
+  }
+
+  .room-button, .home-button, .login-button {
+    padding: 0.8rem;
+    font-size: 0.9rem;
+  }
+
+  .movie-poster {
+    height: 250px;
+  }
+}
+  
